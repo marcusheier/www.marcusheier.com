@@ -1386,3 +1386,8 @@ body.page-event-w51 {
     height: 1px;
     overflow: hidden;
 }
+
+/* Google's scheduler can render transparent regions inside its frame. */
+.page-event-w51 iframe[src^="https://calendar.google.com/calendar/appointments/"] {
+    background-color: #fff;
+}
