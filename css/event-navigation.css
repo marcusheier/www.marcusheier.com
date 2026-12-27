@@ -1,4 +1,5 @@
 /* Shared page links inside the event landing page's original dark header. */
+.event-w45-header-anchor { position: relative; z-index: 20; }
 .page-event-w45 .nav-menu { display: flex; align-items: center; gap: 1.6rem; margin: 0; padding: 0; list-style: none; }
 .page-event-w45 .nav-menu a { position: relative; display: inline-flex; align-items: center; min-height: 44px; color: var(--event-w45-white); font: 500 .7rem/1.5 var(--event-w45-sans); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; }
 .page-event-w45 .nav-menu a:not(.nav-cta)::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; border-radius: 2px; background: linear-gradient(110deg,#83b9ef,#a8a1ed,#e1a0cd); transform: scaleX(0); transform-origin: left; transition: transform .22s ease; }

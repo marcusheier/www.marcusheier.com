@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank you for joining The North Star Collective | Marcus Heier</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/purple-chrome.css">
+    <link rel="stylesheet" href="css/north-star-landing.css?v=arch">
+    <link rel="stylesheet" href="css/north-star-collective.css?v=orbs">
+    <style>
+        .welcome-header {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: clamp(1rem, 2vw, 2rem);
+            padding: 1.25rem 8%;
+            background: var(--landing-ink);
+            border-bottom: 1px solid var(--landing-line);
+        }
+
+        .welcome-header::before,
+        .welcome-header::after {
+            content: "";
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ecd5b080);
+        }
+
+        .welcome-header::after {
+            transform: scaleX(-1);
+        }
+
+        .welcome-header img {
+            display: block;
+            width: clamp(6rem, 10vw, 7.5rem);
+        }
+
+        .welcome.north-star-hero {
+            padding-block: clamp(3rem, 6vw, 6rem);
+            text-align: center;
+        }
+
+        .welcome .north-star-inner {
+            position: relative;
+            max-width: 46rem;
+        }
+
+        .welcome .eyebrow {
+            justify-content: center;
+        }
+
+        .welcome .eyebrow::after {
+            content: "";
+            width: 2rem;
+            height: 1px;
+            background: var(--landing-gold);
+        }
+
+        .welcome .north-star-subtitle {
+            margin: 1.5rem auto 1rem;
+        }
+
+        .welcome .next-steps {
+            max-width: 56ch;
+            margin: auto;
+            color: var(--landing-muted);
+        }
+
+        .north-star-landing .north-star-host.vip {
+            background: #e6effc linear-gradient(115deg, #e6effc, #f1edfa 60%, #faecec);
+            padding-block: clamp(4rem, 8vw, 8rem);
+        }
+
+        .vip .north-star-host-grid {
+            max-width: 72rem;
+            align-items: center;
+        }
+
+        .north-star-landing .vip h2 {
+            color: var(--landing-indigo);
+            max-width: 22ch;
+            margin: 0 auto clamp(2rem, 4vw, 4rem);
+            text-align: center;
+        }
+
+        .north-star-landing .vip h3 {
+            color: var(--landing-indigo);
+            font-size: clamp(2rem, 3.4vw, 3.4rem);
+            line-height: 1.08;
+        }
+
+        .vip .button {
+            width: 100%;
+            min-height: 66px;
+        }
+
+        .north-star-landing .vip p {
+            color: #393751;
+        }
+
+        .vip h2 em {
+            color: #484080;
+        }
+
+        .vip p {
+            max-width: 52ch;
+            margin-top: 1.25rem;
+        }
+
+        .vip .vip-price {
+            border-top: 1px solid var(--landing-line-light);
+            padding-top: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .vip-price strong {
+            display: block;
+            color: #484080;
+            font: 500 3.5rem/1.2 var(--font-serif);
+            font-variant-numeric: lining-nums;
+        }
+
+        .vip-price small {
+            font: 700 .9rem var(--landing-sans);
+        }
+
+        @media (max-width: 850px) {
+            .vip .north-star-host-grid {
+                max-width: 34rem;
+                gap: 2rem;
+            }
+
+            .vip img {
+                justify-self: center;
+            }
+
+            .vip .button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body class="page-north-star north-star-landing">
+    <div class="site-shell">
+        <a class="north-star-skip" href="#main-content">Skip to content</a>
+        <header class="welcome-header">
+            <a href="index.html" aria-label="Marcus Heier home">
+                <img src="assets/logo/logo white.png" alt="Marcus Heier">
+            </a>
+        </header>
+        <main id="main-content" tabindex="-1">
+            <section class="north-star-hero welcome" aria-labelledby="welcome-title">
+                <div class="north-star-inner">
+                    <p class="eyebrow">The North Star Collective</p>
+                    <h1 id="welcome-title">Thank you <em>for joining.</em></h1>
+                    <p class="north-star-subtitle">I’m glad you’re here. I look forward to spending the next 12 weeks
+                        with you.</p>
+                    <p class="next-steps">Check your inbox for your welcome email and an invitation to our private
+                        Skool community. You’ll find the orientation and session schedule there.</p>
+                </div>
+            </section>
+            <section class="north-star-host vip" aria-labelledby="vip-title">
+                <h2 class="north-star-inner" id="vip-title">Want to upgrade to the <em>VIP package?</em></h2>
+                <div class="north-star-inner north-star-host-grid">
+                    <img src="assets/north-star/marcus-portrait.webp" alt="Marcus Heier" width="680" height="680">
+                    <div>
+                        <h3>Have one-to-one support with Marcus during the program.</h3>
+                        <p>For those who want to make the most of their 12-week journey, the VIP package includes six
+                            private one-to-one sessions with Marcus.
+
+                            Through his connection with both his guides and yours, Marcus offers personalized guidance
+                            and deeper insights, supporting you in understanding where you are, what needs your
+                            attention, and how to move forward in alignment with your North Star.</p>
+                        <p>This is the ultimate experience for self discovery and creation of momentum in your life.</p>
+                        <p class="vip-price"><strong>$777 <small>USD</small></strong>
+                            Limited spots available.</p>
+                        <a class="button button--primary" href="https://buy.stripe.com/7sYfZgdD6ba75Tz9289Zm0b">
+                            Upgrade to VIP now <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-panel">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <a href="index.html" aria-label="Marcus Heier home">
+                            <img class="footer-logo" src="assets/logo/logo white.png" alt="Marcus Heier" loading="lazy">
+                        </a>
+                        <img class="footer-small-logo" src="assets/logo-footer/logo-white.png" alt="HIGHER logo"
+                            loading="lazy">
+                        <a class="footer-contact" href="mailto:info@marcusheier.com">info@marcusheier.com</a>
+                    </div>
+                    <nav class="footer-link-group" aria-label="Explore the website">
+                        <h3>Explore</h3>
+                        <a href="about.html">About Marcus</a>
+                        <a href="services.html">Services</a>
+                        <a href="8week.html">North Star Method</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                    <nav class="footer-link-group" aria-label="Connect with Marcus">
+                        <h3>Connect</h3>
+                        <a href="https://calendar.app.google/EeLUNfc2a21rRc5Z8" target="_blank"
+                            rel="noopener noreferrer">Book a session <span aria-hidden="true">↗</span></a>
+                        <a href="https://www.instagram.com/marcusheier" target="_blank"
+                            rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+                        <a href="https://www.youtube.com/@HIGHERLearning444" target="_blank"
+                            rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+                    </nav>
+                </div>
+                <p class="footer-copyright">© 2026 HIGHER Coaching · Marcus Heier. All rights reserved. Please obtain
+                    written permission before reproducing or distributing original text, images, music, or other
+                    material from this website.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="js/north-star-lights.js?v=hero" defer></script>
+    <script src="js/site.js" defer></script>
+</body>
+
+</html>

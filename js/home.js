@@ -101,7 +101,10 @@
         var pagers = slides.map(function (slide) {
             var body = slide.querySelector('.testimonial-body');
             var name = slide.querySelector('.testimonial-client').textContent;
-            var original = body.textContent;
+            // Collapse source formatting while preserving blank lines between paragraphs.
+            var original = body.textContent.trim().split(/\n(?:[^\S\n]*\n)+/)
+                .map(function (paragraph) { return paragraph.replace(/\s+/g, ' ').trim(); })
+                .join('\n\n');
             var chunks = original.match(/\S+\s*|\s+/g) || [];
             var content = document.createElement('span');
             content.className = 'review-page-text';

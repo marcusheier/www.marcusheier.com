@@ -2,7 +2,7 @@
     'use strict';
 
     // Paste the public /exec URL of the Events feed deployment here before upload.
-    const feedUrl = '';
+    const feedUrl = 'https://script.google.com/macros/s/AKfycbymSS7rOM7z3VOxd7KFHQ7a0qQo2kDixQwyasJI0ulYFApLn3T1WW3nZlW-_NVTNVtn/exec';
     const cards = document.getElementById('events-cards');
     const status = document.getElementById('events-status');
     const banners = Array.from(document.querySelectorAll('a.event-banner'));
@@ -113,12 +113,29 @@
     }
 
     function renderBanner(announcement) {
-        if (typeof announcement?.text !== 'string' || !announcement.text.trim()) return;
+        if (typeof announcement?.text !== 'string' || !announcement.text.trim()) {
+            banners.forEach(banner => {
+                const text = banner.querySelector('.event-banner-text');
+                const date = banner.querySelector('.event-banner-date');
+                if (text) text.textContent = '';
+                if (date) {
+                    date.textContent = '';
+                    date.hidden = true;
+                }
+            });
+            return;
+        }
 
         banners.forEach(banner => {
             const text = banner.querySelector('.event-banner-text');
-            const date = banner.querySelector('.event-banner-date');
-            if (!text || !date) return;
+            if (!text) return;
+            let date = banner.querySelector('.event-banner-date');
+            if (!date) {
+                date = document.createElement('span');
+                date.className = 'event-banner-date';
+                date.hidden = true;
+                banner.append(' ', date);
+            }
 
             text.textContent = announcement.text;
             if (typeof announcement.dateText === 'string' && announcement.dateText.trim()) {
@@ -146,6 +163,12 @@
         });
     }
 
+    const cacheKey = 'marcusEventsBannerV1';
+    try {
+        const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null');
+        if (cached?.version === 1 && cached.banner) renderBanner(cached.banner);
+    } catch (_) {}
+
     function finish(payload) {
         if (settled) return;
         settled = true;
@@ -153,7 +176,12 @@
         // A script that arrives after the timeout must be harmless.
         window[callback] = function () {};
         script.remove();
-        if (payload?.version === 1) renderBanner(payload.banner);
+        if (payload?.version === 1) {
+            try {
+                localStorage.setItem(cacheKey, JSON.stringify({ version: 1, banner: payload.banner || null }));
+            } catch (_) {}
+            renderBanner(payload.banner);
+        }
         if (!cards || !status) return;
         let message = 'Upcoming events are temporarily unavailable. Please try again later.';
         if (payload && payload.version === 1 && Array.isArray(payload.events)) {

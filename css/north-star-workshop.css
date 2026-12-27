@@ -1,0 +1,171 @@
+.north-star-landing {
+    --workshop-ink: #202b57;
+    --workshop-copy: #36436e;
+    --workshop-accent: #433c91;
+    --workshop-action: #344897;
+    --workshop-light: #f4f5ff;
+    --landing-indigo: var(--workshop-ink);
+    --landing-ivory: var(--workshop-light);
+    --landing-line-light: #38487839;
+}
+
+.north-star-landing .site-header {
+    background: linear-gradient(110deg, #243467, #374483 70%, #514984);
+}
+
+.north-star-hero {
+    background:
+        linear-gradient(105deg, #f4f5ff 0%, #eef1fff7 32%, #e3e9ffdf 53%, #8295eb4d 100%),
+        url("../assets/background/prisma1.webp") center / cover #c2ccf7;
+    border-bottom-color: var(--landing-line-light);
+}
+
+.north-star-hero h1 {
+    color: var(--workshop-ink);
+}
+
+.north-star-hero h1 em,
+.north-star-hero .eyebrow,
+.north-star-provisional {
+    color: var(--workshop-accent);
+}
+
+.north-star-hero .eyebrow::before {
+    background: var(--workshop-accent);
+}
+
+.north-star-facts,
+.north-star-facts p + p {
+    border-color: var(--landing-line-light);
+}
+
+.north-star-hero-art img {
+    border-color: #f7f3ffb8;
+    box-shadow: 0 24px 65px #27386d47;
+}
+
+.north-star-landing :is(.north-star-hero, .north-star-pillars, .north-star-host, .north-star-faq) p {
+    color: var(--workshop-copy);
+}
+
+.north-star-landing .north-star-hero .button--primary {
+    background: var(--workshop-action);
+    border-color: var(--workshop-action);
+    box-shadow: 0 16px 38px #364c9438;
+    color: #fff;
+}
+
+.north-star-landing .north-star-hero .button--primary:is(:hover, :focus-visible) {
+    background: #283979;
+    border-color: #283979;
+}
+
+.north-star-landing .north-star-hero :focus-visible {
+    outline-color: var(--workshop-accent);
+}
+
+.north-star-landing .north-star-pillars,
+.north-star-tinted {
+    --landing-line: #e7eaff55;
+    --landing-muted: #f0f1ff;
+    --landing-gold-light: #ffd9c8;
+    background: linear-gradient(120deg, #334788, #414a96 56%, #59468b);
+}
+
+.north-star-landing .north-star-pillars {
+    --landing-line-light: #ffffff47;
+}
+
+.north-star-landing .north-star-pillars :is(h2, h3, p) {
+    color: #fff;
+}
+
+.north-star-landing .north-star-host {
+    background: linear-gradient(115deg, #e1eaff, #eee6fb 65%, #fff0eb);
+}
+
+.north-star-action {
+    --landing-gold-light: #bcefff;
+    background:
+        radial-gradient(ellipse at 5% 25%, #4ca6e579, transparent 49%),
+        radial-gradient(ellipse at 91% 20%, #536ee67a, transparent 48%),
+        radial-gradient(ellipse at 98% 100%, #49bba366, transparent 46%),
+        linear-gradient(130deg, #13264b, #202c61 65%, #173c53);
+    border-block: 2px solid #7786d2;
+}
+
+.north-star-landing .north-star-action h2 {
+    color: var(--landing-white);
+}
+
+.north-star-landing .north-star-action:focus-visible {
+    outline-color: var(--landing-gold-light);
+    outline-offset: -2px;
+}
+
+.north-star-landing .north-star-registration-button {
+    position: relative;
+    width: 100%;
+    min-height: clamp(58px, 5vw, 72px);
+    margin-top: 1.75rem;
+    padding-inline: 2.4rem;
+    font-size: clamp(.78rem, 1.3vw, 1.1rem);
+    background: #fff;
+    border-color: #fff;
+    color: var(--workshop-action);
+    box-shadow: 0 16px 38px #8594ff35;
+}
+
+.north-star-landing .north-star-registration-button:is(:hover, :focus-visible) {
+    background: #e3e0ff;
+    color: var(--workshop-ink);
+    box-shadow: 0 20px 48px #8594ff55;
+}
+
+.north-star-registration-button span {
+    position: absolute;
+    right: 1.1rem;
+    font-size: 1.25em;
+}
+
+.north-star-registration-button[aria-disabled="true"] {
+    pointer-events: none;
+}
+
+.north-star-landing :is(.north-star-host, .north-star-faq) .north-star-link {
+    color: var(--workshop-accent);
+}
+
+.north-star-landing .site-footer {
+    background: linear-gradient(120deg, #dbe4fc, #e9e3fa 56%, #f8e4ec);
+}
+
+.north-star-landing .footer-panel {
+    border-color: #c2cef281;
+    background: linear-gradient(125deg, #344783, #414b8d 55%, #554886);
+}
+
+.north-star-landing .footer-link-group h3 {
+    color: #e0daf7;
+}
+
+.north-star-landing .footer-copyright {
+    border-top-color: #b6c4f094;
+    color: #eceefd;
+}
+
+@media (max-width: 850px) {
+    .north-star-hero {
+        background:
+            linear-gradient(180deg, #f4f5ff 0%, #eef1fff7 48%, #d7e1ffba 66%, #8295eb4d 100%),
+            url("../assets/background/prisma1.webp") center / cover #c2ccf7;
+    }
+}
+
+.north-star-lights {
+    --light-halo: #5664ed;
+}
+
+.north-star-lights span {
+    box-shadow: 0 0 3px #8997ed, 0 0 9px var(--light-halo);
+}

@@ -1030,6 +1030,51 @@ main {
     color: var(--color-icy-blue);
 }
 
+.page-north-star .section--pillars {
+    text-align: center;
+}
+
+.page-north-star .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+    margin-block: clamp(2rem, 5vw, 4rem);
+    text-align: left;
+}
+
+.page-north-star .pillar img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-card);
+}
+
+.page-north-star .pillar h3 {
+    margin: 1.25rem 0 0.5rem;
+    color: var(--color-soft-gold);
+}
+
+.page-north-star .pillars-divider {
+    width: min(11rem, 60%);
+    height: 1px;
+    margin: 0 auto calc(clamp(1.75rem, 3vw, 2.5rem) + 10px);
+    border: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+}
+
+.page-north-star .pillars-closing {
+    max-width: 62ch;
+    margin-inline: auto;
+}
+
+@media (max-width: 760px) {
+    .page-north-star .pillar-grid {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 30rem;
+        margin-inline: auto;
+    }
+}
+
 .page-north-star .eyebrow,
 .page-north-star .phase-heading span,
 .page-north-star .week-card span {

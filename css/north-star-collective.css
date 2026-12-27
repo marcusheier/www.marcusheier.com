@@ -1,0 +1,175 @@
+/* Accent colors drawn from Marcus’s glow-darkest reference. */
+.north-star-hero {
+    background:
+        radial-gradient(ellipse at 94% 100%, #c83f6b5c, transparent 36%),
+        radial-gradient(ellipse at 66% 104%, #177d9380, transparent 39%),
+        radial-gradient(ellipse at 81% 23%, #3261d39c, transparent 47%),
+        linear-gradient(120deg, #11132d, #151c40 56%, #26204b);
+}
+
+.north-star-hero-art img {
+    border-color: #b2c2ff80;
+}
+
+.north-star-facts p {
+    padding-block: 1.05rem;
+}
+
+.north-star-facts strong {
+    display: inline-block;
+    margin-bottom: .3rem;
+    color: var(--landing-gold-light);
+    font-size: .72rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 561px) {
+    .north-star-audiences {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.north-star-pillars .north-star-intro p {
+    line-height: 1.4;
+}
+
+.north-star-framework {
+    background: linear-gradient(115deg, #e8eef9, #f2ebf5);
+    border-top: 1px solid var(--landing-line-light);
+}
+
+.north-star-framework .north-star-split {
+    display: block;
+}
+
+.north-star-framework #framework-title {
+    max-width: 17ch;
+    margin: 0 auto clamp(2.5rem, 5vw, 4.5rem);
+    text-align: center;
+}
+
+.north-star-landing .north-star-framework :is(h2, h3) {
+    color: var(--landing-indigo);
+}
+
+.north-star-framework-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.5rem, 3.5vw, 3rem);
+}
+
+.north-star-framework-item {
+    min-width: 0;
+}
+
+.north-star-framework-item > div {
+    padding-top: 1.5rem;
+}
+
+.north-star-landing .north-star-framework-item h3 {
+    font-size: clamp(2.25rem, 3.5vw, 3.15rem);
+    line-height: 1.05;
+}
+
+.north-star-framework .north-star-framework-item img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: right center;
+    border-radius: 48% 48% 0 0 / 25% 25% 0 0;
+}
+
+.north-star-landing .north-star-framework-item p {
+    margin-top: .85rem;
+    color: #514b5a;
+}
+
+@media (max-width: 850px) {
+    .north-star-framework-list {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .north-star-framework .north-star-framework-item {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .north-star-framework-item > div {
+        padding: 0;
+    }
+}
+
+@media (max-width: 560px) {
+    .north-star-framework .north-star-framework-item {
+        display: block;
+    }
+
+    .north-star-framework .north-star-framework-item img {
+        aspect-ratio: 1;
+        border-radius: 48% 48% 0 0 / 35% 35% 0 0;
+    }
+
+    .north-star-framework-item > div {
+        padding-block: 1.25rem .5rem;
+    }
+}
+
+.north-star-landing .north-star-host,
+.north-star-tinted {
+    background:
+        radial-gradient(ellipse at 99% 15%, #21808b69, transparent 48%),
+        radial-gradient(ellipse at 14% 105%, #3054b883, transparent 52%),
+        linear-gradient(125deg, #182449, #122836);
+}
+
+.north-star-landing .north-star-host :is(h2, p) {
+    color: #fff;
+}
+
+.north-star-landing .north-star-host .north-star-link {
+    color: var(--landing-gold-light);
+    outline-color: currentColor;
+}
+
+.north-star-landing .north-star-faq {
+    background: linear-gradient(115deg, #e8eef8, #eeebf7 59%, #f5e6e6);
+}
+
+.north-star-landing :is(.north-star-pillars, .north-star-curriculum) {
+    background: linear-gradient(115deg, #e7dff0, #d4dff3, #d2e1f1);
+}
+
+.north-star-action {
+    background:
+        radial-gradient(ellipse at 99% 100%, #cd4f5f87, transparent 46%),
+        radial-gradient(ellipse at 2% 28%, #2459c389, transparent 48%),
+        linear-gradient(130deg, #131a3c, #262047 62%, #482541);
+}
+
+.north-star-curriculum .north-star-weeks .north-star-session {
+    color: #263e75;
+    text-align: right;
+}
+
+.north-star-channeling {
+    color: #5351b4;
+}
+
+@supports (background-clip: text) {
+    .north-star-channeling {
+        background: linear-gradient(100deg, #2473cb, #7843c0);
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+.north-star-panel .north-star-secondary {
+    margin-top: clamp(2.75rem, 5vw, 4rem);
+}
