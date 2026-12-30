@@ -6,6 +6,16 @@
     var targets;
     if (document.querySelector('.hero-section--home')) {
         targets = Array.from(document.querySelectorAll('.section--light .section-inner, .section--split, .home-testimonial-grid, .about-preview-media, .about-preview-copy, .link-grid a, .footer-panel'));
+    } else if (document.querySelector('.north-star-landing')) {
+        targets = Array.from(document.querySelectorAll(
+            '.north-star-outcomes h2, .north-star-outcomes .north-star-split > div, ' +
+            '.north-star-pillars .north-star-intro, .north-star-pillar, ' +
+            '.north-star-host-grid > *, ' +
+            '.north-star-framework h2, .north-star-framework-item, ' +
+            '.north-star-curriculum .north-star-intro, .north-star-weeks li, ' +
+            '.north-star-testimonials .testimonials-header, .north-star-testimonials .testimonial-carousel, ' +
+            '.north-star-panel, .north-star-faq .north-star-split > div, .footer-panel'
+        ));
     } else if (document.querySelector('.page-event-w45')) {
         targets = Array.from(document.querySelectorAll('.reveal, .event-w45-footer__inner'));
     } else {
