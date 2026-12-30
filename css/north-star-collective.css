@@ -1,7 +1,10 @@
 /* Accent colors drawn from the Three Pillars section. */
 .north-star-hero {
     padding-block: clamp(3.5rem, 6vw, 5.5rem);
-    background: linear-gradient(130deg, #111a37 0%, #23254b 48%, #514365 100%);
+    background:
+        radial-gradient(ellipse at 72% 58%, #4b356e40, transparent 58%),
+        radial-gradient(ellipse at 22% 24%, #1b316b4d, transparent 52%),
+        linear-gradient(130deg, #090e22 0%, #171836 50%, #342949 100%);
 }
 
 .north-star-hero-inner {
@@ -19,6 +22,11 @@
 .north-star-panel #cohort-checkout {
     min-height: 115px;
     padding-block: 1.5rem;
+}
+
+.north-star-hero .eyebrow {
+    grid-column: 1 / -1;
+    margin: 0 0 -1rem;
 }
 
 .north-star-hero h1 {
@@ -426,4 +434,35 @@
 
 .north-star-panel .north-star-secondary {
     margin-top: clamp(2.75rem, 5vw, 4rem);
+}
+
+/* Smooth FAQ accordion open/close */
+.north-star-questions details::details-content {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+    contain: layout;
+}
+
+.north-star-questions details:not([open])::details-content {
+    block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .north-star-questions details[open] > :is(p, ul) {
+        animation: none;
+    }
+
+    .north-star-questions details::details-content {
+        transition: block-size .32s cubic-bezier(.22, .68, .28, 1), content-visibility .32s allow-discrete, display .32s allow-discrete;
+    }
+
+    .north-star-framework-item:nth-child(2).scroll-reveal,
+    .north-star-audiences .north-star-pillar:nth-child(2).scroll-reveal,
+    .north-star-outcomes .north-star-split > div:nth-child(2).scroll-reveal {
+        transition-delay: .1s;
+    }
+
+    .north-star-framework-item:nth-child(3).scroll-reveal {
+        transition-delay: .2s;
+    }
 }
