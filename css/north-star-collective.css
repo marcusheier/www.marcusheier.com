@@ -490,11 +490,6 @@
     font: 700 13px/1.2 var(--landing-sans);
 }
 
-.north-star-pillars-cta {
-    margin-top: clamp(2rem, 4vw, 3rem);
-    text-align: center;
-}
-
 /* The player begins above the hero boundary and flows into the outcomes. */
 .north-star-landing {
     --collective-video-overlap: clamp(3.5rem, 10vw, 8rem);
