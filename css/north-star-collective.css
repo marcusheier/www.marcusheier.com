@@ -326,6 +326,12 @@
 }
 
 .north-star-outcomes .north-star-split > div + div,
+.north-star-audience-icon {
+    display: block;
+    margin-bottom: .85rem;
+    color: var(--landing-gold-light);
+}
+
 .north-star-audiences .north-star-pillar + .north-star-pillar {
     border-image: linear-gradient(to bottom, var(--collective-divider-colors)) 1;
 }
@@ -520,4 +526,19 @@
     width: 100%;
     height: 100%;
     border: 0;
+}
+
+.north-star-peer-note {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .north-star-peer-lead {
+        display: none;
+    }
+
+    .north-star-peer-note {
+        display: block;
+        margin-block: .5rem 1rem;
+    }
 }
