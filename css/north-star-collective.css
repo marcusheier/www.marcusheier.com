@@ -466,3 +466,8 @@
         transition-delay: .2s;
     }
 }
+
+.north-star-pillars-cta {
+    margin-top: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+}
